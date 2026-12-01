@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium Full Stack Developer & Data Analyst Portfolio - Crafting Digital Excellence with Modern Technologies" />
+  <meta name="keywords" content="full stack developer, data analyst, portfolio, web developer, MERN, AI, machine learning" />
+  <meta name="author" content="Developer Name" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Developer Portfolio | Full Stack & Data Analytics" />
+  <meta property="og:description" content="Premium Full Stack Developer & Data Analyst crafting digital excellence with modern technologies." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Developer Portfolio | Full Stack & Data Analytics" />
+  <meta name="twitter:description" content="Premium Full Stack Developer & Data Analyst Portfolio" />
+  <title>Developer Portfolio | Full Stack & Data Analytics</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Space Grotesk', 'sans-serif'],
+            body: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            'dark-primary': '#080511',
+            'dark-secondary': '#0B0718',
+            'dark-tertiary': '#10091F',
+            'dark-quaternary': '#140B28',
+'accent': '#FF2E2E',
+            'accent-light': '#FF7A7A',
+            'text-secondary': '#F0D9D9',
+            'text-muted': '#B58A8A',
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'></text></svg>" />
+</head>
+<body>
+
+  <!-- ============================================================
+       PAGE LOADER
+       ============================================================ -->
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <p>Loading</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       SCROLL PROGRESS BAR
+       ============================================================ -->
+  <div class="scroll-progress" role="progressbar" aria-label="Scroll progress"></div>
+
+  <!-- ============================================================
+       CURSOR GLOW EFFECT
+       ============================================================ -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       BACKGROUND EFFECTS (Canvas + Glows)
+       ============================================================ -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+    <div class="floating-circle"></div>
+    <div class="floating-circle"></div>
+    <div class="floating-circle"></div>
+  </div>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       ============================================================ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <span class="mobile-section-label"></span>
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a href="#home" role="menuitem" class="active">Home</a></li>
+        <li role="none"><a href="#about" role="menuitem">About</a></li>
+        <li role="none"><a href="#services" role="menuitem">What I Do</a></li>
+        <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#experience" role="menuitem">Experience</a></li>
+        <li role="none"><a href="#education" role="menuitem">Education</a></li>
+        <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HOME / HERO SECTION
+       ============================================================ -->
+  <section id="home" class="hero" aria-label="Home">
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-greeting reveal">Hello, I'm</p>
+        <h1 class="hero-name reveal" style="transition-delay: 100ms;">
+          <span>Hiba Noushad Villan</span>
+        </h1>
+        <div class="hero-typing reveal" style="transition-delay: 200ms;">
+          Full Stack Developer<span class="cursor"></span>
+        </div>
+        <!-- Freelance Availability Badge -->
+        <div class="availability-badge reveal" style="transition-delay: 250ms;">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">Available for Freelance Work</span>
+        </div>
+        <p class="hero-description reveal" style="transition-delay: 300ms;">
+          Crafting digital experiences as a Full Stack Developer and Vibe Coder, while exploring Data Analytics to transform data, ideas, and curiosity into meaningful insights.
+
+        </p>
+        <div class="hero-buttons reveal" style="transition-delay: 400ms;">
+          <a href="assets/resume.pdf" class="btn btn-primary ripple" download aria-label="Download CV">
+            <i class="fas fa-download" aria-hidden="true"></i> Download CV
+          </a>
+          <a href="#contact" class="btn btn-secondary ripple" aria-label="Contact Me">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Contact Me
+          </a>
+        </div>
+        <!-- Social Links in Hero -->
+        <div class="social-links reveal" style="transition-delay: 500ms;">
+          <a href="https://www.linkedin.com/in/hiba-noushad-villan-34a635281/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.instagram.com/hiba.villan/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram Profile">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://threads.net" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Threads Profile">
+            <i class="fab fa-threads"></i>
+          </a>
+<a href="mailto:email@example.com" class="social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll Indicator -->
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-text"></span>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       ABOUT ME SECTION
+       ============================================================ -->
+  <section id="about" class="section" aria-label="About Me">
+    <div class="container">
+      <h2 class="section-heading">About <span style="color: var(--accent-primary);">Me</span></h2>
+      <p class="section-subtitle">Passionate about technology, driven by curiosity</p>
+
+      <div class="about-grid">
+        <!-- Profile Image -->
+        <div class="about-image reveal">
+          <div class="about-image-frame">
+            <div class="glow-bg" aria-hidden="true"></div>
+            <img
+              src="assets/images/profile.png"
+              alt="Hiba Noushad Villan - Developer portrait"
+              width="380"
+              height="380"
+              loading="lazy"
+              onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'placeholder-img\' style=\'width:100%;height:100%;border-radius:50%;\'><i class=\'fas fa-user\'></i></div>'"
+            />
+          </div>
+        </div>
+        <div class="about-content">
+        <div class="about-text reveal">
+          <p>
+            I'm a passionate <strong style="color: var(--accent-primary);">Full Stack Developer</strong> and 
+            <strong style="color: var(--accent-primary);">Vibe Coder</strong> who enjoys turning ideas into modern, interactive, and user-friendly digital experiences. With a foundation in web development and a growing interest in Data Analytics, I love combining creativity, technology, and problem-solving to build meaningful solutions.
+          </p>
+          <p>
+          My journey in tech is driven by curiosity and a passion for learning. I enjoy experimenting with new tools, exploring emerging technologies, and bringing ideas to life through code. I believe in continuous growth, learning by building, and creating projects that are both functional and visually engaging..
+          </p>
+          <p>
+           Beyond coding, I’m constantly exploring the world of Data Analytics and expanding my understanding of how data can uncover insights and support smarter decisions. Always curious, always learning, and always building something new.
+          </p>
+        </div>
+
+        <div class="about-highlights reveal" style="transition-delay: 100ms;">
+          <div class="highlight-item">
+            <i class="fas fa-graduation-cap"></i>
+            <span>B.Tech Degree</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-code"></i>
+            <span>5+ Development Technologies</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-project-diagram"></i>
+            <span>3+ Real-World Projects</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-briefcase"></i>
+            <span>2+ Internship Experiences</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-chart-line"></i>
+            <span>1+ Data Analytics Journey</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-heart"></i>
+            <span>Always Learning</span>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHAT I DO SECTION
+       ============================================================ -->
+  <section id="services" class="section" aria-label="What I Do">
+    <div class="container">
+      <h2 class="section-heading">What <span style="color: var(--accent-primary);">I Do</span></h2>
+      <p class="section-subtitle">Transforming ideas into exceptional digital experiences</p>
+
+      <div class="services-grid">
+        <div class="service-card glass-card reveal" style="transition-delay: 0ms;">
+          <div class="icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Full Stack Development</h3>
+          <p>Building robust, scalable web applications from frontend to backend using modern frameworks and best practices.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" style="transition-delay: 100ms;">
+          <div class="icon"><i class="fas fa-chart-bar"></i></div>
+          <h3>Data Analytics</h3>
+          <p>Transforming raw data into actionable insights through statistical analysis, visualization, and predictive modeling.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" style="transition-delay: 200ms;">
+          <div class="icon"><i class="fas fa-robot"></i></div>
+          <h3>AI & GenAI Learning</h3>
+          <p>Exploring cutting-edge artificial intelligence and generative AI to create intelligent, adaptive solutions.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" style="transition-delay: 300ms;">
+          <div class="icon"><i class="fab fa-react"></i></div>
+          <h3>MERN Stack Development</h3>
+          <p>Specializing in MongoDB, Express.js, React, and Node.js to deliver full-stack JavaScript applications.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" style="transition-delay: 400ms;">
+          <div class="icon"><i class="fas fa-code-branch"></i></div>
+          <h3>Open Source Learning</h3>
+          <p>Actively contributing to and learning from the open-source community, sharing knowledge and code.</p>
+        </div>
+
+        <div class="service-card glass-card reveal" style="transition-delay: 500ms;">
+          <div class="icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Responsive Design</h3>
+          <p>Crafting pixel-perfect, mobile-first designs that deliver seamless experiences across all devices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+       ============================================================ -->
+  <section id="skills" class="section" aria-label="Skills">
+    <div class="container">
+      <h2 class="section-heading">My <span style="color: var(--accent-primary);">Skills</span></h2>
+      <p class="section-subtitle">Technologies and tools I work with</p>
+
+      <!-- Frontend -->
+      <div class="skills-category reveal">
+        <h3><i class="fas fa-paint-brush" style="color: var(--accent-primary);"></i> Frontend</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass-card">
+            <i class="fab fa-html5 skill-icon"></i>
+            <h4>HTML5</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="95" data-label="95%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-css3-alt skill-icon"></i>
+            <h4>CSS3</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="90" data-label="90%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-js skill-icon"></i>
+            <h4>JavaScript</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="92" data-label="92%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-react skill-icon"></i>
+            <h4>React</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="88" data-label="88%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-vuejs skill-icon"></i>
+            <h4>Vue.js</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="75" data-label="75%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-tailwind skill-icon"></i>
+            <h4>Tailwind CSS</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="90" data-label="90%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="skills-category reveal">
+        <h3><i class="fas fa-server" style="color: var(--accent-primary);"></i> Backend</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass-card">
+            <i class="fab fa-node-js skill-icon"></i>
+            <h4>Node.js</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="87" data-label="87%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-python skill-icon"></i>
+            <h4>Python</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="85" data-label="85%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-database skill-icon"></i>
+            <h4>Express.js</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="85" data-label="85%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-code skill-icon"></i>
+            <h4>REST APIs</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="90" data-label="90%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Programming Languages -->
+      <div class="skills-category reveal">
+        <h3><i class="fas fa-terminal" style="color: var(--accent-primary);"></i> Programming Languages</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass-card">
+            <i class="fab fa-js skill-icon"></i>
+            <h4>JavaScript</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="92" data-label="92%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-python skill-icon"></i>
+            <h4>Python</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="85" data-label="85%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-java skill-icon"></i>
+            <h4>Java</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="70" data-label="70%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-code skill-icon"></i>
+            <h4>TypeScript</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="78" data-label="78%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-database skill-icon"></i>
+            <h4>SQL</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="82" data-label="82%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-copyright skill-icon"></i>
+            <h4>C/C++</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="65" data-label="65%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Database -->
+      <div class="skills-category reveal">
+        <h3><i class="fas fa-database" style="color: var(--accent-primary);"></i> Database</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass-card">
+            <i class="fas fa-database skill-icon"></i>
+            <h4>MongoDB</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="88" data-label="88%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-database skill-icon"></i>
+            <h4>MySQL</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="80" data-label="80%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-database skill-icon"></i>
+            <h4>PostgreSQL</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="78" data-label="78%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-database skill-icon"></i>
+            <h4>Firebase</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="75" data-label="75%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="skills-category reveal">
+        <h3><i class="fas fa-tools" style="color: var(--accent-primary);"></i> Tools</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass-card">
+            <i class="fas fa-chart-pie skill-icon"></i>
+            <h4>Power BI</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="75" data-label="75%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-table skill-icon"></i>
+            <h4>Tableau</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="70" data-label="70%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-file-excel skill-icon"></i>
+            <h4>Microsoft Excel</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="85" data-label="85%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-git-alt skill-icon"></i>
+            <h4>Git & GitHub</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="90" data-label="90%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-cloud skill-icon"></i>
+            <h4>AWS</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="68" data-label="68%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-plug skill-icon"></i>
+            <h4>Postman</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="78" data-label="78%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fab fa-npm skill-icon"></i>
+            <h4>npm</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="85" data-label="85%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI & Data -->
+      <div class="skills-category reveal">
+        <h3><i class="fas fa-brain" style="color: var(--accent-primary);"></i> AI & Data Analytics</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass-card">
+            <i class="fab fa-python skill-icon"></i>
+            <h4>Pandas</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="82" data-label="82%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-chart-line skill-icon"></i>
+            <h4>NumPy</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="80" data-label="80%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-chart-bar skill-icon"></i>
+            <h4>Power BI</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="75" data-label="75%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-table skill-icon"></i>
+            <h4>TensorFlow</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="65" data-label="65%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-eye skill-icon"></i>
+            <h4>Computer Vision</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="60" data-label="60%"></div>
+            </div>
+          </div>
+          <div class="skill-card glass-card">
+            <i class="fas fa-robot skill-icon"></i>
+            <h4>NLP</h4>
+            <div class="progress-bar">
+              <div class="progress-fill" data-width="62" data-label="62%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+       ============================================================ -->
+  <section id="projects" class="section" aria-label="Projects">
+    <div class="container">
+      <h2 class="section-heading">Featured <span style="color: var(--accent-primary);">Projects</span></h2>
+      <p class="section-subtitle">Showcasing my best work and passion projects</p>
+
+      <div style="text-align: center; font-size: 1.3rem; font-weight: 600; color: var(--accent-primary); margin-bottom: 2.5rem; font-family: var(--font-heading); letter-spacing: 3px; text-transform: uppercase;"></div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass-card featured reveal-scale">
+          <div class="project-image">
+            <img
+              src="assets/projects/project-1.jpg"
+              alt="BCI-Based Wheelchair Prototype"
+              loading="lazy"
+              onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'placeholder-img\'><i class=\'fas fa-brain\'></i></div>'"
+            />
+            <div class="overlay"></div>
+          </div>
+          <div class="project-info">
+            <h3>BCI-Based Wheelchair Prototype</h3>
+            <div class="tech-stack">
+              <span>ESP32</span>
+              <span>EEG</span>
+              <span>IoT</span>
+              <span>GPS</span>
+              <span>Voice Control</span>
+            </div>
+            <p>A smart wheelchair prototype designed to assist paralyzed patients using EEG-based control, with voice and head-movement control as fallback mechanisms, obstacle detection, GPS tracking, and caregiver monitoring.</p>
+            <div class="project-links">
+              <a href="https://github.com/hibavillan/BCI-WHEELCHAIR.git" target="_blank" rel="noopener noreferrer" class="github-link" aria-label="View GitHub repository">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card reveal" style="transition-delay: 100ms;">
+          <div class="project-image">
+            <img
+              src="assets/projects/project-2.jpg"
+              alt="Offensive Language Detection for Instagram"
+              loading="lazy"
+              onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'placeholder-img\'><i class=\'fas fa-shield-alt\'></i></div>'"
+            />
+            <div class="overlay"></div>
+          </div>
+          <div class="project-info">
+            <h3>Offensive Language Detection for Instagram</h3>
+            <div class="tech-stack">
+              <span>Full Stack</span>
+              <span>Machine Learning</span>
+              <span>NLP</span>
+            </div>
+            <p>A full-stack application that uses Machine Learning and Natural Language Processing (NLP) to detect and classify offensive language in Instagram-related text, helping identify inappropriate content and promote safer online interactions.</p>
+            <div class="project-links">
+              <a href="https://github.com/hibavillan/insta-safeguard.git" target="_blank" rel="noopener noreferrer" class="github-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-card reveal" style="transition-delay: 200ms;">
+          <div class="project-image">
+            <img
+              src="assets/projects/project-3.jpg"
+              alt="Recipe App for Beginners"
+              loading="lazy"
+              onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'placeholder-img\'><i class=\'fas fa-utensils\'></i></div>'"
+            />
+            <div class="overlay"></div>
+          </div>
+          <div class="project-info">
+            <h3>Recipe App for Beginners</h3>
+            <div class="tech-stack">
+              <span>Full Stack</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Database</span>
+            </div>
+            <p>A beginner-friendly full-stack recipe application designed to help users discover and explore simple recipes with an intuitive interface, making cooking easier and more accessible for beginners.</p>
+            <div class="project-links">
+              <a href="https://github.com/hibavillan/RECIPE-APP-FOR-BEGINNERS.git" target="_blank" rel="noopener noreferrer" class="github-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card glass-card reveal" style="transition-delay: 300ms;">
+          <div class="project-image">
+            <img
+              src="assets/projects/project-4.jpg"
+              alt="E-Commerce Product Listing"
+              loading="lazy"
+              onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'placeholder-img\'><i class=\'fas fa-shopping-cart\'></i></div>'"
+            />
+            <div class="overlay"></div>
+          </div>
+          <div class="project-info">
+            <h3>E-Commerce Product Listing</h3>
+            <div class="tech-stack">
+              <span>Full Stack</span>
+              <span>Web Technologies</span>
+            </div>
+            <p>A full-stack e-commerce project focused on creating and managing product listings, developed as part of your internship experience.</p>
+            <div class="project-links">
+              <a href="https://github.com/hibavillan/e-commerce.git" target="_blank" rel="noopener noreferrer" class="github-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+<!-- Project 5 -->
+        <div class="project-card glass-card reveal" style="transition-delay: 400ms;">
+          <div class="project-image">
+            <img
+              src="assets/projects/project-5.jpg"
+              alt="Open Source Job Portal"
+              loading="lazy"
+              onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'placeholder-img\'><i class=\'fas fa-briefcase\'></i></div>'"
+            />
+            <div class="overlay"></div>
+          </div>
+          <div class="project-info">
+            <h3> Open Source Job Portal</h3>
+            <div class="tech-stack">
+              <span>Full Stack</span>
+              <span>Web Technologies</span>
+            </div>
+            <p>A full-stack job portal designed to help users explore and discover relevant job opportunities through a simple and user-friendly web platform.</p>
+            <div class="project-links">
+              <a href="https://github.com/hibavillan/job-portal-site.git" target="_blank" rel="noopener noreferrer" class="github-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card glass-card reveal" style="transition-delay: 500ms;">
+          <div class="project-image">
+            <img
+              src="assets/projects/project-6.jpg"
+              alt="PaisaTrack - Personal Finance Tracker"
+              loading="lazy"
+              onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'placeholder-img\'><i class=\'fas fa-wallet\'></i></div>'"
+            />
+            <div class="overlay"></div>
+          </div>
+          <div class="project-info">
+            <h3>PaisaTrack</h3>
+            <div class="tech-stack">
+              <span>Full Stack</span>
+              <span>Finance</span>
+              <span>Tracking</span>
+            </div>
+            <p>A full-stack personal finance tracking application designed to help users manage their income, expenses, and savings in a simple and intuitive way.</p>
+            <div class="project-links">
+              <a href="https://github.com/hibavillan/paisatrack.git" target="_blank" rel="noopener noreferrer" class="github-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE SECTION
+       ============================================================ -->
+  <section id="experience" class="section" aria-label="Experience">
+    <div class="container">
+      <h2 class="section-heading">Work <span style="color: var(--accent-primary);">Experience</span></h2>
+      <p class="section-subtitle">Professional journey and career milestones</p>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-card glass-card">
+            <h3>Data Analytics & GenAI Program</h3>
+            <p class="company">Techolas Technologies, Calicut</p>
+            <p class="duration"><i class="far fa-calendar-alt" aria-hidden="true"></i> 2026 – Present</p>
+            <p>Currently pursuing a 9-month program focused on Data Analytics and Generative AI. Developing skills in Excel, Power BI, Tableau, SQL, Python, and data visualization. Exploring data analysis and AI-powered approaches to solving real-world problems.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" style="transition-delay: 100ms;">
+          <div class="timeline-card glass-card">
+            <h3>Full Stack Web Development Intern</h3>
+            <p class="company">INTRNFORTE</p>
+            <p class="duration"><i class="far fa-calendar-alt" aria-hidden="true"></i> 2025</p>
+            <p>Gained hands-on experience in full-stack web development through practical projects. Worked on an E-Commerce Product Listing project and an Open Source Job Portal. Applied web development concepts to build functional and user-friendly applications.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" style="transition-delay: 200ms;">
+          <div class="timeline-card glass-card">
+            <h3>Intern</h3>
+            <p class="company">ICT Academy of Kerala</p>
+            <p class="duration"><i class="far fa-calendar-alt" aria-hidden="true"></i> 2024</p>
+            <p>Gained practical exposure to software development and emerging technologies. Strengthened technical and problem-solving skills through hands-on learning and project-based activities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EDUCATION SECTION
+       ============================================================ -->
+  <section id="education" class="section" aria-label="Education">
+    <div class="container">
+      <h2 class="section-heading">My <span style="color: var(--accent-primary);">Education</span></h2>
+      <p class="section-subtitle">Academic background and qualifications</p>
+
+      <div class="education-grid">
+        <div class="education-card glass-card reveal">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div>
+            <h3>Bachelor of Technology (B.Tech) – Computer Science and Engineering</h3>
+            <p class="institution">Sree Narayana Gurukulam College of Engineering, Kadayiruppu, Kerala</p>
+            <p class="edu-duration"><i class="far fa-calendar-alt" aria-hidden="true"></i> 2022 – 2026</p>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 0.5rem;">KTU (APJ Abdul Kalam Technological University) | CGPA: 7.79 / 10</p>
+          </div>
+        </div>
+
+        <div class="education-card glass-card reveal" style="transition-delay: 200ms;">
+          <div class="edu-icon"><i class="fas fa-chart-line"></i></div>
+          <div>
+            <h3>Data Analytics with Generative AI – Professional Program</h3>
+            <p class="institution">Techolas Technologies, Calicut</p>
+            <p class="edu-duration"><i class="far fa-calendar-alt" aria-hidden="true"></i> 2026 – Present</p>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 0.5rem;">Currently developing skills in Data Analytics, Excel, SQL, Power BI, Tableau, Python, Data Visualization, and Generative AI.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CERTIFICATIONS SECTION (REMOVED)
+       ============================================================ -->
+
+  <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+  <section id="contact" class="section" aria-label="Contact Me">
+    <div class="container">
+      <h2 class="section-heading">Get In <span style="color: var(--accent-primary);">Touch</span></h2>
+      <p class="section-subtitle">Have a project in mind? Let's work together</p>
+
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form glass-card reveal">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" class="sr-only" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0);">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Full Name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email" class="sr-only" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0);">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Your Email Address" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject" class="sr-only" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0);">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Subject" required />
+            </div>
+            <div class="form-group">
+              <label for="message" class="sr-only" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0);">Your Message</label>
+              <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary ripple" style="width: 100%;">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal" style="transition-delay: 100ms;">
+          <div class="contact-info-card glass-card">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Location</h4>
+              <p>Malappuram,Kerala,India</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card glass-card">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>hibanoushadvillan@gmail.com</p>
+            </div>
+          </div>
+
+          <!-- Social Links in Contact -->
+          <div style="margin-top: 0.5rem;">
+            <h4 style="margin-bottom: 0.75rem; font-size: 0.95rem;">Follow Me</h4>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/hiba-noushad-villan-34a635281/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://www.instagram.com/hiba.villan/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://threads.net" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Threads">
+                <i class="fab fa-threads"></i>
+              </a>
+              <a href="mailto:hibanoushadvillan@gmail.com" class="social-link" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/hiba-noushad-villan-34a635281/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.instagram.com/hiba.villan/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://threads.net" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Threads">
+          <i class="fab fa-threads"></i>
+        </a>
+        <a href="mailto:hibanoushadvillan@gmail.com" class="social-link" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+      <p>&copy; 2026 <span style="color: var(--accent-primary);">Hiba Noushad Villan</span>. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to Top" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+<!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="script.js"></script>
+</body>
+</html>
